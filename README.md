@@ -6,7 +6,12 @@ competing native cart, and delivers cart customizations as **paste-ready UpCart 
 files**, not theme code.
 
 - **Plugin source:** https://github.com/Viney29/upcart-tf-plugin
-- **The golden rule:** [output-contract.md](output-contract.md)
+- **The golden rule:** [output-contract.md](output-contract.md) — a copy of the plugin's
+  [`knowledge/output-contract.md`](https://github.com/Viney29/upcart-tf-plugin/blob/main/knowledge/output-contract.md);
+  the `gotchas.md` it references lives in the plugin repo:
+  [`knowledge/gotchas.md`](https://github.com/Viney29/upcart-tf-plugin/blob/main/knowledge/gotchas.md)
+  (see also [`knowledge/overview.md`](https://github.com/Viney29/upcart-tf-plugin/blob/main/knowledge/overview.md)
+  and [`knowledge/customization.md`](https://github.com/Viney29/upcart-tf-plugin/blob/main/knowledge/customization.md))
 - **Worked example (reference cart):** [reference-cart.md](reference-cart.md)
 
 > **Note:** TF may not deliver the whole cart in one pass. Getting to 100% often takes a few
